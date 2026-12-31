@@ -1,5 +1,7 @@
 <h2 style="text-align:center;">Hello</h2>
 
+<h3 style="text-align:center;">About Me</h3>
+
 ```yaml
 name: Jerôme De Wit
 located_in: Vienna
@@ -14,6 +16,8 @@ fields_of_interest:
     "Korean-Chinese Culture"
   ]
 ```
+
+<h3 style="text-align:center;">Github Stats</h3>
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=jeromedewit&rank_icon=github&show_icons=true&include_all_commits=true&theme=gruvbox)](https://github-stats-extended.vercel.app/api?username=jeromedewit&rank_icon=github&show_icons=true&include_all_commits=true&theme=gruvbox)
 
