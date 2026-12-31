@@ -1,8 +1,9 @@
 <h2 style="text-align:center;">Hello</h2>
 
 <p>Welcome to my GitHub page</p>
-<p>Here you will mostly find tutorials and examples explaining Python libraries</p>
-<p>that are sueful when pursuing Digital Humanities projects related to Korean Studies.</p>
+
+<p>Here you will mostly find tutorials about Python libraries that are useful
+when pursuing Digital Humanities projects related to Korean Studies.</p>
 
 <h3 style="text-align:center;">About Me</h3>
 
